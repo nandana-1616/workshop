@@ -145,7 +145,7 @@ export function ContactSection() {
     <section id="contact" className="scroll-mt-20 py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="07 // Contact Experience"
+          eyebrow="06 // Contact Experience"
           title={contact.heading}
           subtitle={contact.description}
         />

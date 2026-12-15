@@ -27,7 +27,7 @@ export function InterestsSection() {
     <section id="interests" className="scroll-mt-20 py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="06 // Personal Interests"
+          eyebrow="05 // Personal Interests"
           title="CURIOSITY IN MOTION."
           subtitle="Creative, technical, and interpersonal pursuits that keep my perspective sharp and energized."
         />

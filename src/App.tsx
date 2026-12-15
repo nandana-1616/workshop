@@ -99,15 +99,6 @@ export function App() {
                   }
                 />
                 <Route
-                  path="/achievements"
-                  element={
-                    <HomePage
-                      initialSection="achievements"
-                      onEasterEggUnlock={() => setEasterEggOpen(true)}
-                    />
-                  }
-                />
-                <Route
                   path="/contact"
                   element={
                     <HomePage

@@ -6,7 +6,6 @@ export const navItems: NavItem[] = [
   { id: 'skills', label: 'Skills', href: '/#skills' },
   { id: 'projects', label: 'Projects', href: '/#projects' },
   { id: 'education', label: 'Education', href: '/#education' },
-  { id: 'achievements', label: 'Achievements', href: '/#achievements' },
   { id: 'contact', label: 'Contact', href: '/#contact' },
 ];
 

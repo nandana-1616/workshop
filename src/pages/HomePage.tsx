@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { TechTicker } from '../components/ui/TechTicker';
 import { AboutSection } from '../sections/AboutSection';
-import { AchievementsSection } from '../sections/AchievementsSection';
 import { ContactSection } from '../sections/ContactSection';
 import { EducationSection } from '../sections/EducationSection';
 import { HeroSection } from '../sections/HeroSection';
@@ -46,7 +45,6 @@ export function HomePage({ initialSection, onEasterEggUnlock }: HomePageProps) {
       <SkillsSection />
       <ProjectsSection />
       <EducationSection />
-      <AchievementsSection />
       <InterestsSection />
       <ContactSection />
     </main>

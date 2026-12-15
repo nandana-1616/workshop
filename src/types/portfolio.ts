@@ -96,15 +96,6 @@ export interface EducationItem {
   highlights: string[];
 }
 
-export interface AchievementItem {
-  id: string;
-  title: string;
-  category: string;
-  description: string;
-  iconName: 'trophy' | 'mic';
-  accent: 'violet' | 'blue';
-}
-
 export interface InterestItem {
   name: string;
   description: string;
