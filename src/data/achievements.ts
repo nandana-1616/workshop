@@ -8,7 +8,7 @@ export const achievements: AchievementItem[] = [
     description:
       'Secured first place in the school-level Shot Put competition, demonstrating focus, discipline, and competitive spirit.',
     iconName: 'trophy',
-    accent: 'violet',
+    accent: 'blue',
   },
   {
     id: 'public-speaking-appreciation',
@@ -17,6 +17,6 @@ export const achievements: AchievementItem[] = [
     description:
       'Recognized by faculty for clear, confident public speaking and effective audience communication.',
     iconName: 'mic',
-    accent: 'blue',
+    accent: 'red',
   },
 ];
