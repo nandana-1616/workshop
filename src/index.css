@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-midnight: #101014;
+    --bg-charcoal: #24212e;
+    --accent-violet: #8b5cf6;
+    --accent-blue: #5b8cff;
+    --accent-lavender: #c4b5fd;
+    --text-offwhite: #f5f3ff;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      sans-serif;
+    background-color: var(--bg-midnight);
+    color: var(--text-offwhite);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Syne', 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #101014;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #24212e;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8b5cf6;
+  }
+}
+
+@layer utilities {
+  .bg-grid-futuristic {
+    background-image:
+      linear-gradient(to right, rgba(196, 181, 253, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(91, 140, 255, 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .glass-studio {
+    background: linear-gradient(
+      145deg,
+      rgba(36, 33, 46, 0.72),
+      rgba(16, 16, 20, 0.88)
+    );
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .text-gradient-neon {
+    background: linear-gradient(135deg, #f5f3ff 0%, #c4b5fd 35%, #8b5cf6 70%, #5b8cff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="nm-accent" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="272" height="272" rx="36" stroke="url(#nm-accent)" stroke-opacity="0.35" stroke-width="1.5" />
+  <circle cx="160" cy="160" r="108" stroke="url(#nm-accent)" stroke-opacity="0.25" stroke-dasharray="6 8" stroke-width="1.5" />
+  <circle cx="160" cy="160" r="72" stroke="#C4B5FD" stroke-opacity="0.2" stroke-width="1" />
+  <path d="M56 160H264M160 56V264" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1" />
+</svg>
+
